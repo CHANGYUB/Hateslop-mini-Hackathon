@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #F8FAFC; }
+      .card { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 2; rx: 14; }
+      .card-dark { fill: #0F172A; stroke: #0F172A; stroke-width: 2; rx: 14; }
+      .card-accent { fill: #F0FDF4; stroke: #16A34A; stroke-width: 2; rx: 12; }
+      .card-warn { fill: #FFFBEB; stroke: #D97706; stroke-width: 2; rx: 12; }
+      .card-blue { fill: #F0F9FF; stroke: #0284C7; stroke-width: 2; rx: 12; }
+      .title { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif; font-size: 22px; font-weight: 800; fill: #0F172A; }
+      .subtitle { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif; font-size: 13px; font-weight: 500; fill: #475569; }
+      .step-num { font-family: 'JetBrains Mono', monospace, sans-serif; font-size: 11px; font-weight: 700; fill: #FFFFFF; }
+      .box-title { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif; font-size: 15px; font-weight: 700; fill: #0F172A; }
+      .box-title-light { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif; font-size: 15px; font-weight: 700; fill: #FFFFFF; }
+      .box-text { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif; font-size: 12px; font-weight: 500; fill: #334155; }
+      .box-text-light { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif; font-size: 12px; font-weight: 400; fill: #CBD5E1; }
+      .badge-text { font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Malgun Gothic', sans-serif; font-size: 11px; font-weight: 700; }
+      .arrow { stroke: #475569; stroke-width: 2.5; fill: none; marker-end: url(#arrowhead); }
+      .arrow-green { stroke: #16A34A; stroke-width: 2.5; fill: none; marker-end: url(#arrowhead-green); }
+      .arrow-dashed { stroke: #D97706; stroke-width: 2; stroke-dasharray: 6 4; fill: none; marker-end: url(#arrowhead-warn); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#475569" />
+    </marker>
+    <marker id="arrowhead-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#16A34A" />
+    </marker>
+    <marker id="arrowhead-warn" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#D97706" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="680" rx="18" class="bg" stroke="#E2E8F0" stroke-width="2" />
+
+  <!-- Header -->
+  <text x="40" y="46" class="title">AI 운영 대타 · 세 부서 변동사항 최신화 및 동기화 UX 흐름도</text>
+  <text x="40" y="70" class="subtitle">한 부서의 행사 변경 입력부터 5기 RAG + Harness 검증 루프, 타 부서 변경점(Diff) 동기화 브리핑 및 권한별(RBAC) 열람까지의 전체 사용자 경험</text>
+
+  <!-- ==================== STEP 1: 부서 권한 선택 & 변동 입력 ==================== -->
+  <rect x="40" y="100" width="250" height="390" class="card" />
+  <rect x="56" y="118" width="68" height="22" rx="6" fill="#0F172A" />
+  <text x="90" y="133" text-anchor="middle" class="step-num">STEP 01</text>
+  <text x="134" y="134" class="box-title">권한 확인 및 변동 입력</text>
+
+  <!-- Role Verification Subcard -->
+  <rect x="56" y="154" width="218" height="92" class="card-blue" />
+  <text x="70" y="176" class="badge-text" fill="#0369A1">👤 부서별 담당자 권한 검증 (RBAC)</text>
+  <text x="70" y="196" class="box-text">• 운영·기획부 박헤슬 (OPS-101)</text>
+  <text x="70" y="214" class="box-text">• 교육·지식관리부 김헤슬 (EDU-204)</text>
+  <text x="70" y="232" class="box-text">• 재무·회계부 이헤슬 (FIN-309)</text>
+
+  <!-- Event Selection Subcard -->
+  <rect x="56" y="260" width="218" height="96" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="70" y="282" class="badge-text" fill="#0F172A">📅 대상 행사 선택 / 데이터 업로드</text>
+  <text x="70" y="302" class="box-text">5기 Context Engineering과 RAG</text>
+  <text x="70" y="320" class="box-text">실전 워크숍 (EDU-2026-H2-05)</text>
+  <text x="70" y="340" class="box-text" fill="#64748B">오프라인 · 2026.09.09 14:00~16:00</text>
+
+  <!-- Command Input Subcard -->
+  <rect x="56" y="370" width="218" height="102" rx="10" fill="#0F172A" />
+  <text x="70" y="394" class="badge-text" fill="#38BDF8">💬 운영 대타(다람)에게 명령 입력</text>
+  <text x="70" y="418" class="box-text-light">“이 워크숍을 온라인으로 바꿔줘.</text>
+  <text x="70" y="436" class="box-text-light">시간은 그대로.”</text>
+  <text x="70" y="458" class="badge-text" fill="#FDE047">→ [운영 대타 실행] 클릭</text>
+
+  <!-- Arrow Step 1 -> Step 2 -->
+  <path d="M 290 295 L 332 295" class="arrow" />
+
+  <!-- ==================== STEP 2: 2D 캐릭터 상태 & 5기 RAG + Harness 루프 ==================== -->
+  <rect x="336" y="100" width="490" height="390" class="card" />
+  <rect x="354" y="118" width="68" height="22" rx="6" fill="#0F172A" />
+  <text x="388" y="133" text-anchor="middle" class="step-num">STEP 02</text>
+  <text x="432" y="134" class="box-title">2D 캐릭터 상태 연동 &amp; AI 영향 분석·검증 루프</text>
+
+  <!-- 2D Character Status Bar -->
+  <rect x="354" y="154" width="454" height="58" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="370" y="177" class="badge-text" fill="#0284C7">🐿️ 캐릭터 다람 실시간 상태 변화</text>
+  <text x="370" y="198" class="box-text">대기 중  ➔  [행사 기록과 실습 자료 확인 중]  ➔  [일정과 공지 초안 저장 완료]</text>
+
+  <!-- Stage 2-1: 5기 RAG -->
+  <rect x="354" y="226" width="218" height="118" class="card-blue" />
+  <text x="368" y="248" class="badge-text" fill="#0369A1">① 5기 RAG &amp; 컨텍스트 최소화</text>
+  <text x="368" y="268" class="box-text">• 취소(OPS-024)·중복 ID 사전 격리</text>
+  <text x="368" y="286" class="box-text">• 대상 일정 1건 + 실습 후보 3건</text>
+  <text x="368" y="304" class="box-text">  + 연결 회계 지출 2건만 선별 주입</text>
+  <text x="368" y="326" class="badge-text" fill="#0369A1">• 다중 후보 시 후보 선택 UI 제시</text>
+
+  <!-- Stage 2-2: OpenAI GPT -->
+  <rect x="590" y="226" width="218" height="118" class="card-dark" />
+  <text x="604" y="248" class="badge-text" fill="#A5B4FC">② OpenAI GPT 구조화 판단</text>
+  <text x="604" y="268" class="box-text-light">• 모델: gpt-6.1-luna</text>
+  <text x="604" y="286" class="box-text-light">• 타 부서 영향도 분석 및</text>
+  <text x="604" y="304" class="box-text-light">  원격 실습·공지 초안 JSON 생성</text>
+  <text x="604" y="326" class="badge-text" fill="#38BDF8">• 근거 ID(evidenceIds) 명시</text>
+
+  <!-- Arrow 2-1 -> 2-2 -->
+  <path d="M 572 285 L 588 285" class="arrow" />
+
+  <!-- Stage 2-3: 5기 Harness Verification -->
+  <rect x="354" y="360" width="454" height="112" class="card-accent" />
+  <text x="370" y="383" class="badge-text" fill="#15803D">③ 5기 Harness · Loop Engineering 결정론적 서버 검증 (실패 시 최대 1회 재요청)</text>
+  <text x="370" y="405" class="box-text">✓ [운영] 시작·종료 시각은 AI 생성값이 아닌 원본 레코드(14:00~16:00)에서 그대로 복사</text>
+  <text x="370" y="425" class="box-text">✓ [교육] 추천 실습(EDU-2026-H2-05)의 remoteReady === true 및 ‘접속 링크 추후 안내’ 문구 검증</text>
+  <text x="370" y="445" class="box-text">✓ [재무] 연결 대관 예약금(PAY-2026-H2-002 · 100,000원, 미확인) 기반 환불 조건 확인 할 일 결정</text>
+
+  <!-- Retry Feedback Dashed Loop -->
+  <path d="M 760 360 L 760 346" class="arrow-dashed" />
+  <text x="710" y="464" class="badge-text" fill="#B45309">※ 검증 실패 시 미저장 및 다음 행동 안내</text>
+
+  <!-- Arrow Step 2 -> Step 3 -->
+  <path d="M 826 295 L 868 295" class="arrow-green" />
+
+  <!-- ==================== STEP 3: 타 부서 최신 동기화 브리핑 ==================== -->
+  <rect x="872" y="100" width="288" height="390" class="card" />
+  <rect x="888" y="118" width="68" height="22" rx="6" fill="#15803D" />
+  <text x="922" y="133" text-anchor="middle" class="step-num">STEP 03</text>
+  <text x="966" y="134" class="box-title">타 부서 최신 동기화 &amp; Diff</text>
+
+  <!-- Sync Button Banner -->
+  <rect x="888" y="152" width="256" height="40" rx="8" fill="#0F172A" />
+  <text x="1016" y="177" text-anchor="middle" class="badge-text" fill="#FFFFFF">🔄 [타 부서 최신 동기화 실행] 클릭</text>
+
+  <!-- Dept 1 Diff -->
+  <rect x="888" y="204" width="256" height="82" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="902" y="225" class="badge-text" fill="#0F172A">🏢 1. 운영·기획부 (박헤슬) · 발신</text>
+  <text x="902" y="245" class="box-text">방식: 오프라인 ➔ 온라인 전환</text>
+  <text x="902" y="263" class="box-text">시간: 2026.09.09 14:00~16:00 유지</text>
+
+  <!-- Dept 2 Diff -->
+  <rect x="888" y="296" width="256" height="82" class="card-accent" />
+  <text x="902" y="317" class="badge-text" fill="#15803D">🌐 2. 교육·지식관리부 (김헤슬) · 동기화</text>
+  <text x="902" y="337" class="box-text">실습: EDU-2026-H2-05 자동 연결</text>
+  <text x="902" y="355" class="box-text">공지: ‘접속 링크 추후 안내’ 초안 반영</text>
+
+  <!-- Dept 3 Diff -->
+  <rect x="888" y="388" width="256" height="84" class="card-warn" />
+  <text x="902" y="409" class="badge-text" fill="#B45309">💰 3. 재무·회계부 (이헤슬) · 동기화</text>
+  <text x="902" y="429" class="box-text">지출: PAY-2026-H2-002 (100,000원)</text>
+  <text x="902" y="447" class="box-text">할 일: ‘장소 예약금 환불 조건 확인’ 생성</text>
+
+  <!-- ==================== STEP 4: 하단 4대 결과 탭 & localStorage 사본 보호 ==================== -->
+  <rect x="40" y="516" width="1120" height="128" class="card" />
+  <rect x="56" y="534" width="68" height="22" rx="6" fill="#0F172A" />
+  <text x="90" y="549" text-anchor="middle" class="step-num">STEP 04</text>
+  <text x="134" y="550" class="box-title">4대 작업 결과 탭 열람 및 브라우저 localStorage 작업 사본 영구 유지 (공통 원본 읽기 전용 보호)</text>
+
+  <!-- 4 Tabs -->
+  <rect x="56" y="568" width="256" height="58" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="72" y="590" class="badge-text" fill="#0F172A">① 일정 변경 전후 탭</text>
+  <text x="72" y="610" class="box-text">공통 원본(읽기 전용) vs 작업 사본 비교</text>
+
+  <rect x="332" y="568" width="256" height="58" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="348" y="590" class="badge-text" fill="#0F172A">② 저장한 공지 탭</text>
+  <text x="348" y="610" class="box-text">원격 실습 링크 포함 공지 복사·직접 편집</text>
+
+  <rect x="608" y="568" width="256" height="58" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="624" y="590" class="badge-text" fill="#0F172A">③ 확인할 할 일 탭 (권한별 승인)</text>
+  <text x="624" y="610" class="box-text">재무·회계부(이헤슬) 환불 조건 확인 완료 토글</text>
+
+  <rect x="884" y="568" width="256" height="58" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5" />
+  <text x="900" y="590" class="badge-text" fill="#0F172A">④ 판단에 쓴 출처 탭</text>
+  <text x="900" y="610" class="box-text">세 부서 실제 URL·시트 행 번호·4단계 로그</text>
+</svg>

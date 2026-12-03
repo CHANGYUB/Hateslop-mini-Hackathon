@@ -1,0 +1,6 @@
+{
+  "name": "AI 운영 대타",
+  "description": "행사 운영 기록(운영·기획, 교육·지식관리, 재무·회계)을 읽고 검증 루프를 거쳐 일정 사본, 참가자 공지 초안, 환불 확인 할 일을 자동 갱신하는 한국어 캐릭터 기반 AI 행사 운영 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

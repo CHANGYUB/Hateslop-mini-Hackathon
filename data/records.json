@@ -1,0 +1,155 @@
+{
+  "events": [
+    {
+      "id": "evt-rag-workshop",
+      "title": "5기 Context Engineering과 RAG 실전 워크숍 (EDU-2026-H2-05)",
+      "startsAt": "2026-09-09T14:00:00+09:00",
+      "endsAt": "2026-09-09T16:00:00+09:00",
+      "mode": "offline",
+      "venue": "본사 세미나실 (외부 대관 공급사-002 연계)",
+      "status": "scheduled",
+      "sourceTitle": "공통 일정 Google Calendar (헤이트슬롭 사내 일정) & 교육·지식관리부 정기 교육 세션 DB (EDU-2026-H2-05)",
+      "sourceRef": "https://calendar.google.com/calendar/embed?src=d8f7f014139209acc9ed34555c676340231dc96aa8491f1c2c62078b8cbe3f18%40group.calendar.google.com&ctz=Asia%2FSeoul (UID: b0fd160d-212e-4f88-9025-1d829947eb90) · https://royal-voice-d1c.notion.site/ca075c7c5562831e928f8144833cf9d5"
+    },
+    {
+      "id": "evt-agent-workshop",
+      "title": "Harness·Loop Engineering과 최소 Agent Loop 워크숍 (EDU-2026-H2-03)",
+      "startsAt": "2026-08-12T14:00:00+09:00",
+      "endsAt": "2026-08-12T16:00:00+09:00",
+      "mode": "offline",
+      "venue": "본사 세미나실",
+      "status": "scheduled",
+      "sourceTitle": "공통 일정 Google Calendar (헤이트슬롭 사내 일정) & 교육·지식관리부 정기 교육 세션 DB (EDU-2026-H2-03)",
+      "sourceRef": "https://calendar.google.com/calendar/embed?src=d8f7f014139209acc9ed34555c676340231dc96aa8491f1c2c62078b8cbe3f18%40group.calendar.google.com&ctz=Asia%2FSeoul (UID: 06f6cb75-862b-47c3-a293-77a960cb8343) · https://royal-voice-d1c.notion.site/6c175c7c55628214b66d81709a8b5aa5"
+    },
+    {
+      "id": "EVT-016",
+      "title": "2026 하반기 프로젝트 발표회 (EVT-016)",
+      "startsAt": "2026-11-19T14:00:00+09:00",
+      "endsAt": "2026-11-19T17:00:00+09:00",
+      "mode": "offline",
+      "venue": "외부 세미나실",
+      "status": "scheduled",
+      "sourceTitle": "운영·기획부 행사 및 프로그램 DB (EVT-016) & 공통 일정 Google Calendar",
+      "sourceRef": "https://royal-voice-d1c.notion.site/p/bf7e2be5abd18381afcf8125f0ab5547 (EVT-016) · Google Calendar UID: 19c1699a-0756-48a3-8781-3ff853d217ca"
+    },
+    {
+      "id": "EVT-017",
+      "title": "2026 하반기 산학협력 프로그램 기획 회의 (EVT-017)",
+      "startsAt": "2026-11-26T15:00:00+09:00",
+      "endsAt": "2026-11-26T17:00:00+09:00",
+      "mode": "hybrid",
+      "venue": "",
+      "status": "scheduled",
+      "sourceTitle": "운영·기획부 행사 및 프로그램 DB (EVT-017 · 기획 중, 장소 미정)",
+      "sourceRef": "https://royal-voice-d1c.notion.site/p/bf7e2be5abd18381afcf8125f0ab5547 (EVT-017)"
+    },
+    {
+      "id": "OPS-024-CANCELLED",
+      "title": "Docker·MCP 오프라인 보충 실습 세미나 (OPS-024 공용 키 한도 소진 후 취소)",
+      "startsAt": "2026-06-24T14:00:00+09:00",
+      "endsAt": "2026-06-24T16:00:00+09:00",
+      "mode": "offline",
+      "venue": "본사 세미나실",
+      "status": "cancelled",
+      "sourceTitle": "운영·기획부 운영 문서·회고 DB (OPS-024 · 취소된 보충 일정)",
+      "sourceRef": "https://royal-voice-d1c.notion.site/p/bf7e2be5abd18381afcf8125f0ab5547 (OPS-024)"
+    },
+    {
+      "id": "evt-rag-workshop",
+      "title": "5기 Context Engineering과 RAG 실전 워크숍 (중복 등록된 캘린더 백업 항목)",
+      "startsAt": "2026-09-09T14:00:00+09:00",
+      "endsAt": "2026-09-09T16:00:00+09:00",
+      "mode": "offline",
+      "venue": "본사 세미나실",
+      "status": "scheduled",
+      "sourceTitle": "교육·지식관리부 정기 교육 세션 DB 중복 이력 (EDU-2026-H2-05)",
+      "sourceRef": "https://royal-voice-d1c.notion.site/84d75c7c556282498ed30197762ede99 (EDU-2026-H2-05 중복 레코드)"
+    }
+  ],
+  "learningMaterials": [
+    {
+      "id": "EDU-2026-H2-05",
+      "title": "Context Engineering과 RAG 실습 (edu-2026h2-context-rag)",
+      "summary": "개인 노트북과 브라우저·로컬 Python 환경(src/pipeline.py, data/handbook.md)만으로 문서 청킹, 검색 증강(RAG) 컨텍스트 구성, 근거 기반 응답 생성을 집에서 독립적으로 수행할 수 있는 원격 실습 저장소",
+      "url": "https://github.com/not-hateslop-inc/edu-2026h2-context-rag",
+      "remoteReady": true,
+      "sourceTitle": "교육·지식관리부 정기 교육 세션 DB (EDU-2026-H2-05) & GitHub (not-hateslop-inc/edu-2026h2-context-rag)",
+      "sourceRef": "https://royal-voice-d1c.notion.site/ca075c7c5562831e928f8144833cf9d5 · https://github.com/not-hateslop-inc/edu-2026h2-context-rag"
+    },
+    {
+      "id": "EDU-2026-H1-07",
+      "title": "RAG 파이프라인 구축 실습 (edu-2026h1-rag-pipeline)",
+      "summary": "사내 핸드북 마크다운과 eval/questions.json을 바탕으로 개인 환경에서 청킹·임베딩·하이브리드 검색과 골든 질문셋 평가를 집에서 실행할 수 있는 RAG 파이프라인 원격 실습",
+      "url": "https://github.com/not-hateslop-inc/edu-2026h1-rag-pipeline",
+      "remoteReady": true,
+      "sourceTitle": "교육·지식관리부 정기 교육 세션 DB (EDU-2026-H1-07) & GitHub (not-hateslop-inc/edu-2026h1-rag-pipeline)",
+      "sourceRef": "https://royal-voice-d1c.notion.site/13b75c7c556282b0b16781e562fb6416 · https://github.com/not-hateslop-inc/edu-2026h1-rag-pipeline"
+    },
+    {
+      "id": "EDU-2026-H2-03",
+      "title": "Harness·Loop Engineering과 최소 Agent Loop 실습 (edu-2026h2-agent-loop)",
+      "summary": "개인 개발 환경에서 max_steps 제한, 도구 호출 검증, 실패 시 재시도 안전장치가 포함된 최소 에이전트 루프(src/agent_loop.py)를 집에서 실행하는 원격 실습 저장소",
+      "url": "https://github.com/not-hateslop-inc/edu-2026h2-agent-loop",
+      "remoteReady": true,
+      "sourceTitle": "교육·지식관리부 정기 교육 세션 DB (EDU-2026-H2-03) & GitHub (not-hateslop-inc/edu-2026h2-agent-loop)",
+      "sourceRef": "https://royal-voice-d1c.notion.site/6c175c7c55628214b66d81709a8b5aa5 · https://github.com/not-hateslop-inc/edu-2026h2-agent-loop"
+    },
+    {
+      "id": "EDU-2026-H1-12",
+      "title": "Docker로 실습 환경 배포 (사내 공용 API 키 의존 현장 실습 · edu-2026h1-mcp-docker)",
+      "summary": "본사 세미나실 사내 공용 실습 API 키와 현장 Docker 데몬 환경에 의존하며, OPS-024 회고에서 공용 키 일일 한도 소진 이슈가 보고되어 원격 단독 실행이 제한된 현장 전용 실습",
+      "url": "https://github.com/not-hateslop-inc/edu-2026h1-mcp-docker",
+      "remoteReady": false,
+      "sourceTitle": "교육·지식관리부 정기 교육 세션 DB (EDU-2026-H1-12) & 운영 회고 (OPS-024)",
+      "sourceRef": "https://royal-voice-d1c.notion.site/d2a75c7c55628220812f81d2b49ece03 · https://github.com/not-hateslop-inc/edu-2026h1-mcp-docker"
+    },
+    {
+      "id": "EDU-2026-H2-14",
+      "title": "Model Serving과 Adapter 배포 (실습 저장소 미연결 · EDU-2026-H2-14)",
+      "summary": "정기 교육 세션 DB에 예정으로 등록되어 있으나 GitHub 실습 저장소 URL과 원격 실행 환경 여부가 아직 연결되지 않은 미확인 자료",
+      "url": "",
+      "remoteReady": false,
+      "sourceTitle": "교육·지식관리부 정기 교육 세션 DB (EDU-2026-H2-14 · 실습 저장소 미연결)",
+      "sourceRef": "https://royal-voice-d1c.notion.site/f3775c7c5562835ba3a00166c9a73077"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "PAY-2026-H2-002",
+      "eventId": "evt-rag-workshop",
+      "description": "외부 세미나실 장소 대관 예약금 (공급사-002 · 계약서 DOC-PAY-2026-H2-002 · 거래내역 TXN-2026-H2-004)",
+      "amountKrw": 100000,
+      "refundStatus": "unknown",
+      "sourceTitle": "재무·회계부 회계 데이터 시트 (정산·지급예정 탭 PAY-2026-H2-002 / 거래내역 탭 TXN-2026-H2-004)",
+      "sourceRef": "https://docs.google.com/spreadsheets/d/1Adfyu2guK1JCacHwyz3zZoWtpF5fx_lFcVGc3zjfkOw/edit?usp=sharing · 정산·지급예정 시트 17행 (PAY-2026-H2-002) & 거래내역 시트 13행 (TXN-2026-H2-004)"
+    },
+    {
+      "id": "CLM-2026-H2-001",
+      "eventId": "evt-rag-workshop",
+      "description": "교육 교재 인쇄비 (김헤슬 청구 · 증빙 DOC-CLM-2026-H2-001 · 거래내역 TXN-2026-H2-003)",
+      "amountKrw": 60000,
+      "refundStatus": "refundable",
+      "sourceTitle": "재무·회계부 회계 데이터 시트 (정산·지급예정 탭 CLM-2026-H2-001 / 거래내역 탭 TXN-2026-H2-003)",
+      "sourceRef": "https://docs.google.com/spreadsheets/d/1Adfyu2guK1JCacHwyz3zZoWtpF5fx_lFcVGc3zjfkOw/edit?usp=sharing · 정산·지급예정 시트 10행 (CLM-2026-H2-001) & 거래내역 시트 12행 (TXN-2026-H2-003)"
+    },
+    {
+      "id": "CLM-2026-H1-004",
+      "eventId": "evt-agent-workshop",
+      "description": "사내 워크숍 행사장 대관 및 진행 물품 예약금 (박헤슬 청구 · 증빙 DOC-CLM-2026-H1-004 · 거래내역 TXN-2026-H1-007)",
+      "amountKrw": 500000,
+      "refundStatus": "unknown",
+      "sourceTitle": "재무·회계부 회계 데이터 시트 (정산·지급예정 탭 CLM-2026-H1-004 / 거래내역 탭 TXN-2026-H1-007)",
+      "sourceRef": "https://docs.google.com/spreadsheets/d/1Adfyu2guK1JCacHwyz3zZoWtpF5fx_lFcVGc3zjfkOw/edit?usp=sharing · 정산·지급예정 시트 9행 (CLM-2026-H1-004) & 거래내역 시트 7행 (TXN-2026-H1-007)"
+    },
+    {
+      "id": "PAY-2026-H2-003",
+      "eventId": "EVT-016",
+      "description": "2026 하반기 프로젝트 발표회 대관 잔금 (공급사-002 · 지급예정 승인 상태 · 계약서 DOC-PAY-2026-H2-003)",
+      "amountKrw": 300000,
+      "refundStatus": "unknown",
+      "sourceTitle": "재무·회계부 회계 데이터 시트 (정산·지급예정 탭 PAY-2026-H2-003)",
+      "sourceRef": "https://docs.google.com/spreadsheets/d/1Adfyu2guK1JCacHwyz3zZoWtpF5fx_lFcVGc3zjfkOw/edit?usp=sharing · 정산·지급예정 시트 18행 (PAY-2026-H2-003)"
+    }
+  ]
+}

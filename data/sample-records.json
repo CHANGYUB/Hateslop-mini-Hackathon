@@ -1,0 +1,135 @@
+{
+  "events": [
+    {
+      "id": "evt-rag-workshop",
+      "title": "5기 RAG 실전 워크숍",
+      "startsAt": "2026-12-05T14:00:00+09:00",
+      "endsAt": "2026-12-05T17:00:00+09:00",
+      "mode": "offline",
+      "venue": "서울 강남 세미나실 A",
+      "status": "scheduled",
+      "sourceTitle": "운영·기획부 학회 일정 샘플 자료",
+      "sourceRef": "샘플 기록 · 운영 일정 항목 01"
+    },
+    {
+      "id": "evt-agent-workshop",
+      "title": "AI 에이전트 & 루프 엔지니어링 워크숍",
+      "startsAt": "2026-12-12T10:00:00+09:00",
+      "endsAt": "2026-12-12T13:00:00+09:00",
+      "mode": "offline",
+      "venue": "판교 테크 라운지 미팅룸 B",
+      "status": "scheduled",
+      "sourceTitle": "운영·기획부 학회 일정 샘플 자료",
+      "sourceRef": "샘플 기록 · 운영 일정 항목 02"
+    },
+    {
+      "id": "evt-curriculum-review",
+      "title": "교육·지식관리 커리큘럼 개편 정기 회의",
+      "startsAt": "2026-12-16T19:30:00+09:00",
+      "endsAt": "2026-12-16T21:00:00+09:00",
+      "mode": "hybrid",
+      "venue": "미확인",
+      "status": "scheduled",
+      "sourceTitle": "운영·기획부 학회 일정 샘플 자료",
+      "sourceRef": "샘플 기록 · 운영 일정 항목 03"
+    },
+    {
+      "id": "evt-cancelled-seminar",
+      "title": "가을 특별 외부 초청 세미나",
+      "startsAt": "2026-11-22T15:00:00+09:00",
+      "endsAt": "2026-11-22T17:00:00+09:00",
+      "mode": "offline",
+      "venue": "서울 역삼 이벤트홀",
+      "status": "cancelled",
+      "sourceTitle": "운영·기획부 학회 일정 샘플 자료",
+      "sourceRef": "샘플 기록 · 운영 일정 항목 04 (취소됨)"
+    },
+    {
+      "id": "evt-rag-workshop",
+      "title": "5기 RAG 실전 워크숍 (중복 입력된 이전 메모)",
+      "startsAt": "2026-12-05T14:00:00+09:00",
+      "endsAt": "2026-12-05T17:00:00+09:00",
+      "mode": "offline",
+      "venue": "서울 강남 세미나실 A",
+      "status": "scheduled",
+      "sourceTitle": "운영·기획부 학회 일정 샘플 자료",
+      "sourceRef": "샘플 기록 · 운영 일정 중복 항목"
+    }
+  ],
+  "learningMaterials": [
+    {
+      "id": "mat-rag-home-lab",
+      "title": "집에서 실행하는 RAG 파이프라인 & 검색 증강 실습",
+      "summary": "개인 노트북과 브라우저 환경만으로 문서 청킹, 키워드·의미 기반 검색, 컨텍스트 주입 및 응답 검증까지 집에서 독립적으로 수행할 수 있는 원격 실습 패키지",
+      "url": "교육·지식관리 샘플 실습 자료 경로 (실제 문서 연결 전)",
+      "remoteReady": true,
+      "sourceTitle": "교육·지식관리부 실습 아카이브 샘플 자료",
+      "sourceRef": "샘플 기록 · 실습 자료 항목 01"
+    },
+    {
+      "id": "mat-rag-onsite-cluster",
+      "title": "교육장 전용 로컬 GPU 서버 클러스터 실습",
+      "summary": "오프라인 세미나실 내부 로컬 네트워크 장비에 직접 접속해야만 실행 가능한 현장 전용 실습 자료",
+      "url": "교육·지식관리 샘플 현장 전용 자료 경로",
+      "remoteReady": false,
+      "sourceTitle": "교육·지식관리부 실습 아카이브 샘플 자료",
+      "sourceRef": "샘플 기록 · 실습 자료 항목 02"
+    },
+    {
+      "id": "mat-harness-loop-lab",
+      "title": "집에서 따라하는 Harness & Loop Engineering 검증 실습",
+      "summary": "개인 개발 환경에서 LLM 구조화 출력 스키마 검증, 근거 ID 대조, 자동 재시도 루프를 구현해 보는 자가 실습 모듈",
+      "url": "교육·지식관리 샘플 루프 엔지니어링 자료 경로 (실제 문서 연결 전)",
+      "remoteReady": true,
+      "sourceTitle": "교육·지식관리부 실습 아카이브 샘플 자료",
+      "sourceRef": "샘플 기록 · 실습 자료 항목 03"
+    },
+    {
+      "id": "mat-legacy-archive",
+      "title": "구버전 기초 프롬프트 실습 노트",
+      "summary": "갱신 전 보관 중인 기초 프롬프트 작성 요약본으로 원격 실습 환경 구성 여부가 아직 확인되지 않은 자료",
+      "url": "",
+      "remoteReady": false,
+      "sourceTitle": "교육·지식관리부 실습 아카이브 샘플 자료",
+      "sourceRef": "샘플 기록 · 실습 자료 항목 04"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-rag-venue-deposit",
+      "eventId": "evt-rag-workshop",
+      "description": "강남 세미나실 A 장소 대관 예약금",
+      "amountKrw": 350000,
+      "refundStatus": "unknown",
+      "sourceTitle": "재무·회계부 반기 지출 기록 샘플 자료",
+      "sourceRef": "샘플 기록 · 재무 지출 항목 01"
+    },
+    {
+      "id": "exp-rag-workbook-print",
+      "eventId": "evt-rag-workshop",
+      "description": "온라인 배포 전환 완료된 PDF 교재 제작비 (현장 인쇄 취소분)",
+      "amountKrw": 60000,
+      "refundStatus": "refundable",
+      "sourceTitle": "재무·회계부 반기 지출 기록 샘플 자료",
+      "sourceRef": "샘플 기록 · 재무 지출 항목 02"
+    },
+    {
+      "id": "exp-agent-venue-deposit",
+      "eventId": "evt-agent-workshop",
+      "description": "판교 테크 라운지 장소 대관 예약금",
+      "amountKrw": 240000,
+      "refundStatus": "unknown",
+      "sourceTitle": "재무·회계부 반기 지출 기록 샘플 자료",
+      "sourceRef": "샘플 기록 · 재무 지출 항목 03"
+    },
+    {
+      "id": "exp-curriculum-snack",
+      "eventId": "evt-curriculum-review",
+      "description": "정기 회의 다과 예비비",
+      "amountKrw": 45000,
+      "refundStatus": "refundable",
+      "sourceTitle": "재무·회계부 반기 지출 기록 샘플 자료",
+      "sourceRef": "샘플 기록 · 재무 지출 항목 04"
+    }
+  ]
+}
